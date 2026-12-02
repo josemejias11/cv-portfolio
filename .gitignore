@@ -12,3 +12,4 @@ coverage
 # Playwright
 playwright-report/
 test-results/
+!.env.example

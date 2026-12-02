@@ -5,54 +5,70 @@ export interface ExperienceItem {
   role: string;
   company: string;
   date: string;
-  desc: string;
+  bullets: string[];
 }
 
 const experiences: ExperienceItem[] = [
   {
-    role: "Senior Creative QA",
-    company: "Lionbridge (Freelance)",
-    date: "Dec 2024 – Present",
-    desc: "Delivered creative QA for localized digital and print assets for Lenovo, Vivo, Motorola. Validated Adobe Experience Manager (AEM) content integration and multilingual asset delivery for Microsoft. Brand compliance validation across responsive web environments.",
+    role: "Senior QA Specialist",
+    company: "Lionbridge (Freelance/Contractor)",
+    date: "Dec 2024 – Nov 2026",
+    bullets: [
+      "Validated SEO, geolocalization metadata, and content deployment for Microsoft properties in Adobe Experience Manager (AEM) across multiple locales.",
+      "Validated localized digital assets for Motorola, Lenovo, and Vivo (presentations, info sheets, sell sheets, eLearning modules, say-and-show content), including ~7 per month each for Motorola and Lenovo, for content accuracy, localization, and brand compliance.",
+      "Fixed master files in InDesign, Photoshop, Acrobat, and PowerPoint; built client review packages.",
+      "Proposed, designed, and built an AI-powered eLearning authoring platform for Lionbridge (Next.js with an AI tutor layer).",
+    ],
   },
   {
-    role: "Senior QA Specialist",
-    company: "dotCMS, USA",
+    role: "Senior QA Engineer",
+    company: "dotCMS (US-based, remote)",
     date: "Aug 2022 – Dec 2024",
-    desc: "Hands-on experience automation strategy on an enterprise headless CMS platform. Maintained Playwright test cases using TypeScript, executing in CI via Docker + GitHub Actions. API testing with Postman and custom scripts across multiple environments. Executed manual test cycles, cross-browser compatibility validation (macOS, Windows), and release regression using Docker containerization. Performed PostgreSQL queries for backend data consistency; assisted by engineering. Managed full defect lifecycle in TCMS; authored test plans, traceability matrices, and release documentation. Improved defect triage processes and defined QA strategy for functional and non-functional testing.",
+    bullets: [
+      "Authored ~1,200 manual test cases for an enterprise headless CMS; these became the source for the team's automated smoke suite and, later, its Playwright regression suite.",
+      "Ran full manual release regression in ~2 days per cycle, supporting releases every 2-3 weeks across 3 browsers in Docker-based builds on macOS and Windows.",
+      "Validated database updates and backend data consistency with PostgreSQL queries during upgrades and releases.",
+      "Maintained Playwright TypeScript tests and ran them in CI with Docker and GitHub Actions.",
+      "Performed API testing with Postman and custom scripts across multiple environments.",
+      "Managed defects from report to resolution, working with developers to reproduce and isolate issues; improved the defect triage process.",
+      "Authored test plans, traceability matrices, release documentation, and QA process documentation.",
+    ],
   },
   {
     role: "Senior QA Specialist",
     company: "Lionbridge, Costa Rica",
     date: "Jun 2018 – Sep 2022",
-    desc: " Creative QA for enterprise brands including Microsoft, Lenovo, Vivo, and Motorola. Validated AEM integrations, multilingual assets, and SEO - Metadata deliverables. Conducted functional, and accessibility testing for web and mobile applications. Built and maintained a QA structure documentation across global functional teams.",
+    bullets: [
+      "Performed creative and content QA of localized digital assets for Microsoft, Lenovo, Vivo, and Motorola, validating content accuracy, localization, and brand compliance.",
+      "Validated AEM content and integrations, multilingual assets, SEO, and metadata deliverables.",
+      "Managed defects through their full lifecycle in Jira and wrote QA process documentation for global teams.",
+    ],
   },
   {
     role: "QA Specialist",
-    company: "The Hangar Interactive, Costa Rica",
+    company: "The Hangar Interactive",
     date: "Oct 2017 – Dec 2017",
-    desc: "Validated website updates for Nissan and Infiniti brands, ensuring consistency across brand requirements. SEO auditing, and cross-browser/device compatibility validation compatibility validation",
+    bullets: ["Release, SEO, and cross-device regression testing for Nissan and Infiniti websites."],
   },
   {
     role: "QA Engineer",
-    company: "Gorilla Logic, Costa Rica",
+    company: "Gorilla Logic",
     date: "Oct 2016 – Aug 2017",
-    desc: "Performed responsive testing QA for SportsLabs client and validated cross-device functionality for US college athletic team websites. Maintained full test documentation and traceability",
+    bullets: ["Responsive and regression testing for SportsLabs, covering US college athletics websites."],
   },
   {
     role: "QA Analyst",
-    company: "Prodigious Latin America, Costa Rica",
+    company: "Prodigious Latin America",
     date: "Oct 2013 – Oct 2016",
-    desc: "Delivered QA for Whirlpool digital properties. Expanded scope to creative testing, ADA compliance, functional validation for Bank of America. Estimated coverage, executed functional test suites, and coached junior QA staff. WCAG standards to ensure websites are fully accessible to people with disabilities",
+    bullets: ["Accessibility (WCAG/ADA) and functional QA for Bank of America and Whirlpool; executed Selenium tests; trained new testers."],
   },
   {
-    role: "Quality Assurance Engineer",
-    company: "Avantica, Costa Rica",
+    role: "QA Engineer I",
+    company: "Avantica",
     date: "Mar 2011 – Jul 2013",
-    desc: "Executed functional and responsive testing for client Web-based applications and defect tracking. Created QA tests scenarios for responsive and mobile native applications. Complete SLTC in Agile scrum workflows",
-  }
+    bullets: ["Functional, responsive, and mobile testing for client web applications in Agile/Scrum teams."],
+  },
 ];
-
 
 export default function Experience() {
   return (
@@ -74,8 +90,8 @@ export default function Experience() {
               </div>
               <p className="text-lg font-medium text-[var(--color-text-secondary)] mb-3">{exp.company}</p>
               <ul className="text-[var(--color-text-tertiary)] leading-relaxed list-disc pl-5 space-y-1">
-                {exp.desc.split('.').filter(d => d.trim().length > 0).map((sentence, i) => (
-                  <li key={i}>{sentence.trim()}.</li>
+                {exp.bullets.map((b, i) => (
+                  <li key={i}>{b}</li>
                 ))}
               </ul>
             </div>

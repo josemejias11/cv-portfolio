@@ -10,22 +10,16 @@ export interface ProjectItem {
 
 const projects: ProjectItem[] = [
   {
+    title: "QA-WORKSHOP-AUTO",
+    desc: "TypeScript automation workspace that generates and runs Playwright suites through a Next.js operator console, reusable automation engine, and MCP server. npm workspace monorepo with ESLint, type-checking, and formatting gates.",
+    link: "https://github.com/josemejias11/qa-workshop-auto",
+    tags: ["TypeScript", "Playwright", "Next.js", "MCP", "Monorepo"]
+  },
+  {
     title: "JDMQADEMO",
-    desc: "Full-stack QA demo: TypeScript, React, Express, PostgreSQL, Playwright, Postman, Allure, Docker, GitHub Actions CI.",
+    desc: "Full-stack demo application with a Playwright end-to-end suite covering UI flows, API contracts, and authentication edge cases. Containerized with Docker Compose and configured for GitHub Actions CI with Allure reports.",
     link: "https://github.com/josemejias11/jdmqademo",
-    tags: ["TypeScript", "React", "Playwright", "Docker", "Express.js", "CI/CD"]
-  },
-  {
-    title: "QA AUTOMATION STACK",
-    desc: "TypeScript WebdriverIO framework with parallel execution, Allure reporting, API/UI/accessibility coverage.",
-    link: "https://github.com/josemejias11/qa-auto-stack",
-    tags: ["TypeScript", "WebdriverIO", "Allure", "API"]
-  },
-  {
-    title: "DEMOS",
-    desc: "Showcasing demos for job applications.",
-    link: "https://github.com/josemejias11/demos",
-    tags: ["Demos", "Testing"]
+    tags: ["TypeScript", "Playwright", "Docker", "GitHub Actions", "Allure"]
   }
 ];
 
@@ -35,7 +29,7 @@ export default function Projects() {
       <ScrollReveal>
         <h2 className="text-3xl font-semibold mb-10 text-[var(--color-text-primary)]">Portfolio Projects</h2>
       </ScrollReveal>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6">
         {projects.map((project, index) => (
           <ScrollReveal key={project.title} delay={0.1 * index}>
             <div className="group bg-[var(--color-surface)] border border-[var(--color-surface-border)] p-8 rounded-[2rem] hover:border-[var(--color-accent-primary)]/50 transition-all duration-300 h-full flex flex-col shadow-lg hover:shadow-[0_0_30px_rgba(2,132,199,0.1)]">

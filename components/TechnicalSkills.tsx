@@ -2,14 +2,14 @@ import React from 'react';
 import ScrollReveal from './ScrollReveal';
 
 const skillCategories = [
-  { category: "Automation", skills: "Playwright (TypeScript), Postman/Newman" },
-  { category: "CI/CD & DevOps", skills: "GitHub Actions, Docker, Docker Compose" },
-  { category: "Languages", skills: "TypeScript" },
-  { category: "Frameworks", skills: "Express.js, Node.js, Playwright" },
-  { category: "Test Management", skills: "TestRails, TestLink, Allure reporting, Jira, Test plans — traceability authoring" },
-  { category: "Databases", skills: "PostgreSQL, ClickHouse, Elasticsearch" },
-  { category: "QA Disciplines", skills: "Functional, Regression, API, WCAG, Cross-browsing, Issues triage" },
-  { category: "Tools", skills: "GitHub, CLI, Sublime Text, WebStorm, Azure DevOps, AEM, Adobe CC" }
+  { category: "Functional QA", skills: "Functional, regression, exploratory, cross-browser, responsive, mobile, and release testing; test design (boundary values, equivalence partitioning); defect triage and lifecycle management" },
+  { category: "Accessibility", skills: "Web and mobile accessibility testing against WCAG and ADA requirements" },
+  { category: "API & Data", skills: "Postman/Newman, REST API testing, PostgreSQL for backend and database-update validation, Zod schema validation" },
+  { category: "Test Management", skills: "Test plans, traceability matrices, release documentation, TestRail, Jira, Azure DevOps" },
+  { category: "Localization & Content QA", skills: "Adobe Experience Manager (AEM), SEO and geolocalization metadata, multilingual asset validation, brand compliance, Adobe Creative Cloud" },
+  { category: "Automation", skills: "Playwright with TypeScript, Selenium (execution), GitHub Actions, Jenkins, Docker, Allure" },
+  { category: "AI-Assisted QA", skills: "Claude Code, MCP server development, GitHub Copilot" },
+  { category: "Tools", skills: "BrowserStack, GitHub" }
 ];
 
 export default function TechnicalSkills() {

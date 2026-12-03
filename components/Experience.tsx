@@ -17,7 +17,7 @@ const experiences: ExperienceItem[] = [
       "Validated SEO, geolocalization metadata, and content deployment for Microsoft properties in Adobe Experience Manager (AEM) across multiple locales.",
       "Validated localized digital assets for Motorola, Lenovo, and Vivo (presentations, info sheets, sell sheets, eLearning modules, say-and-show content), including ~7 per month each for Motorola and Lenovo, for content accuracy, localization, and brand compliance.",
       "Fixed master files in InDesign, Photoshop, Acrobat, and PowerPoint; built client review packages.",
-      "Proposed, designed, and built an AI-powered eLearning authoring platform for Lionbridge (Next.js with an AI tutor layer).",
+      "Authored and championed a technical proposal for an AI-powered eLearning authoring platform for Lionbridge (Next.js with an AI tutor layer).",
     ],
   },
   {

@@ -14,23 +14,24 @@ export default function Page() {
         <Hero />
       </div>
       
-      <SectionWrapper top="2rem" zIndex={10} marginBottom="50vh">
+      {/* Skills and Experience are taller than the viewport, so they must not be sticky. */}
+      <SectionWrapper top="2rem" zIndex={10}>
         <TechnicalSkills />
       </SectionWrapper>
 
-      <SectionWrapper top="3rem" zIndex={20} marginBottom="50vh">
+      <SectionWrapper top="3rem" zIndex={20}>
         <Experience />
       </SectionWrapper>
 
-      <SectionWrapper top="4rem" zIndex={30} marginBottom="50vh">
+      <SectionWrapper top="4rem" zIndex={30} marginBottom="50vh" stack>
         <Projects />
       </SectionWrapper>
 
-      <SectionWrapper top="5rem" zIndex={40} marginBottom="30vh">
+      <SectionWrapper top="5rem" zIndex={40} marginBottom="30vh" stack>
         <AutomationLab />
       </SectionWrapper>
 
-      <SectionWrapper top="6rem" zIndex={50}>
+      <SectionWrapper top="6rem" zIndex={50} stack>
         <Contact />
       </SectionWrapper>
     </main>
